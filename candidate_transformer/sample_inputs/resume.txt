@@ -1,0 +1,13 @@
+JONATHAN SMITH
+jsmith@acme.com | (555) 019-2834 | https://linkedin.com/in/jonsmith
+
+SUMMARY
+Lead Software Engineer with over 8 years of experience building scalable backend platforms and managing software development teams.
+
+EXPERIENCE
+Acme Corp - Lead Engineer (2018-05 - Present)
+- Designed and maintained backend architecture for microservices.
+- Led a team of developers to improve API performance by 40%.
+
+SKILLS
+Python, JavaScript, TypeScript, React, Go, Docker, AWS, SQL

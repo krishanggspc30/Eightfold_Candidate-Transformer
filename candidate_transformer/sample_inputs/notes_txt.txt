@@ -1,0 +1,4 @@
+Candidate: Jonathan Smith
+Phone: 555-019-2834
+Notes: Spoke with him briefly. Very strong React and Python background. Worked at Acme Corp as a Lead Engineer.
+He's looking to transition into a Director of Engineering role.

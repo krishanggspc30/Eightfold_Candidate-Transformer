@@ -1,0 +1,16 @@
+{
+  "login": "jonsmith",
+  "name": "Jon Smith",
+  "email": null,
+  "html_url": "https://github.com/jonsmith",
+  "blog": "https://jonsmith.dev",
+  "location": "San Francisco, CA, US",
+  "company": "Acme Corp",
+  "bio": "Building stuff in Go and Python. Open source contributor.",
+  "public_repos": 14,
+  "languages": {
+    "Go": 15000,
+    "Python": 12000,
+    "JavaScript": 5000
+  }
+}

@@ -1,0 +1,6 @@
+pydantic>=2.0.0
+phonenumbers
+pycountry
+python-dateutil
+pypdf
+pytest

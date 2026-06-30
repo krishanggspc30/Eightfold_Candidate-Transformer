@@ -1,0 +1,40 @@
+{
+  "candidate_info": {
+    "first_name": "Jonathan",
+    "last_name": "Smith",
+    "contact": {
+      "email_address": "jsmith@acme.com",
+      "phone_no": "+15550192834"
+    },
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "United States"
+    },
+    "headline": "Experienced Software Architect & Team Lead"
+  },
+  "core_skills": [
+    "Python",
+    "JavaScript",
+    "Docker",
+    "AWS"
+  ],
+  "history": [
+    {
+      "company_name": "Acme Corporation",
+      "job_title": "Lead Engineer",
+      "start_date": "2018-05",
+      "end_date": "Present",
+      "description": "Led team of 5 backend developers building API microservices."
+    }
+  ],
+  "education": [
+    {
+      "institution_name": "Stanford University",
+      "degree_name": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "end_year": 2016
+    }
+  ],
+  "years_experience": 8.0
+}
